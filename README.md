@@ -22,5 +22,5 @@ My portfolio showcases practical data analysis projects, including dashboards, r
 - Power BI
 
 ### 📫 Connect With Me
-- Email: [Add your professional email]
-- LinkedIn: [Add your LinkedIn profile]
+- Email: bellodeborah511@gmail.com
+- LinkedIn:Bello Deborah Opeyemi
