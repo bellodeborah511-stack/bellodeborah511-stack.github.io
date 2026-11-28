@@ -23,4 +23,4 @@ My portfolio showcases practical data analysis projects, including dashboards, r
 
 ### 📫 Connect With Me
 - Email: bellodeborah511@gmail.com
-- LinkedIn:Bello Deborah Opeyemi
+- LinkedIn:- LinkedIn: [Deborah Opeyemi](https://www.linkedin.com/in/bello-deborah-b64b63247/)
